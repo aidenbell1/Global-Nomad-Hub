@@ -7,9 +7,9 @@ from typing import List, Optional
 from fastapi import APIRouter, Depends, HTTPException, Query, status
 from sqlalchemy.orm import Session
 
-from ....core.database import get_db
-from ....models.location import Location as DBLocation
-from ....models.schemas import (
+from ...core.database import get_db
+from ...models.location import Location as DBLocation
+from ...models.schemas import (
     Location, LocationCreate, LocationUpdate, 
     LocationList, LocationFilters, CostOfLivingTier
 )
